@@ -87,8 +87,8 @@ export function ShowcaseItem({ work, index, total, contain }: ShowcaseItemProps)
       }}
     >
       {/* Framed Image */}
-      <div className="relative w-full md:w-[63%] min-h-[50vh] md:min-h-0 flex items-center justify-center p-6 sm:p-10">
-        <div className="relative w-full h-full border border-border/60 shadow-[0_2px_20px_rgba(0,0,0,0.06)]">
+      <div className="w-full md:w-[63%] p-6 sm:p-10">
+        <div className="relative w-full h-[50vh] md:h-[80vh] border border-border/60 shadow-[0_2px_20px_rgba(0,0,0,0.06)]">
           <Image
             src={work.image}
             alt={work.title}
